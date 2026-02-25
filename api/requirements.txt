@@ -1,0 +1,7 @@
+django
+djangorestframework
+django-environ
+django-cors-headers
+requests
+djangorestframework-simplejwt
+psycopg2-binary
